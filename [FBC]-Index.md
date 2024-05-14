@@ -40,43 +40,43 @@ At a glance, **everything is entirely optional, enable in settings** (profile ->
 
 ### Chat Links and Embeds
 
-![](https://github.com/KittenApps/WCE/blob/upstream-4.63-repo/static/bceEmbeds.png)
+![](https://github.com/KittenApps/fbc-fork/blob/upstream-4.63-repo/static/bceEmbeds.png)
 
 FBC allows clicking links posted in chat and embeds images from trusted domains, such as Discord, Imgur and Tenor. Additionally any links you send will always be inside OOC brackets to ensure stutter algorithms do not break your links.
 
 ### Instant Messenger
 
-![](https://github.com/KittenApps/WCE/blob/upstream-4.63-repo/static/bceInstantMessenger.png)
+![](https://github.com/KittenApps/fbc-fork/blob/upstream-4.63-repo/static/bceInstantMessenger.png)
 
 FBC includes an optional instant messenger that can be used to message with your friends.
 
 ### Require Glasses to See
 
-![](https://github.com/KittenApps/WCE/blob/upstream-4.63-repo/static/bceGlasses.png)
+![](https://github.com/KittenApps/fbc-fork/blob/upstream-4.63-repo/static/bceGlasses.png)
 
 FBC can blur your vision, when your character is not wearing glasses or visors.
 
 ### Confirm Leaving the Club
 
-![](https://github.com/KittenApps/WCE/blob/upstream-4.63-repo/static/bceLeaveProtect.png)
+![](https://github.com/KittenApps/fbc-fork/blob/upstream-4.63-repo/static/bceLeaveProtect.png)
 
 FBC can ask you to confirm when navigating away from the club. This protects against accidental back button or refresh. Best combined with saved credentials for automatic relogin, as relogin will still be required.
 
 ### Lockpick Helper
 
-![](https://github.com/KittenApps/WCE/blob/upstream-4.63-repo/static/bceLockPick.png)
+![](https://github.com/KittenApps/fbc-fork/blob/upstream-4.63-repo/static/bceLockPick.png)
 
 FBC can give hints in the lockpicking minigame, based on your skill. Do note that lockpicking can still be impossible, if you are tied up too tightly or your skill is too low.
 
 ### Full Wardrobe in Chatrooms
 
-![](https://github.com/KittenApps/WCE/blob/upstream-4.63-repo/static/bceFullWardrobe.png)
+![](https://github.com/KittenApps/fbc-fork/blob/upstream-4.63-repo/static/bceFullWardrobe.png)
 
 FBC can allow using the full wardrobe with previews from the singleplayer private room inside online chatrooms.
 
 ### Additional Chat Commands for Convenience
 
-![](https://github.com/KittenApps/WCE/blob/upstream-4.63-repo/static/bceCommands.png)
+![](https://github.com/KittenApps/fbc-fork/blob/upstream-4.63-repo/static/bceCommands.png)
 
 - `/exportlooks <member number> <include restraints: true/false> <include body, eyes, etc: true/false>` allows you to save your or another player's last seen appearance as a string you can later import with BCX or on yourself `/importlooks`. If no member number is given, copies your own appearance. Additional parameters default to "false".
 - `/importlooks [looks string]` sets your current appearance to the copied appearance.
@@ -88,19 +88,19 @@ FBC can allow using the full wardrobe with previews from the singleplayer privat
 
 ### Friend Presence Notifications
 
-![](https://github.com/KittenApps/WCE/blob/upstream-4.63-repo/static/bceNowOnline.png)
+![](https://github.com/KittenApps/fbc-fork/blob/upstream-4.63-repo/static/bceNowOnline.png)
 
 FBC can notify you when friends come and go.
 
 ### Beep Enhancements
 
-![](https://github.com/KittenApps/WCE/blob/upstream-4.63-repo/static/bceMessagePreviewDemo.png)
+![](https://github.com/KittenApps/fbc-fork/blob/upstream-4.63-repo/static/bceMessagePreviewDemo.png)
 
 FBC will display a snippet of the message received in beeps in chat, and clicking the message takes you directly to the beep. This functionality is incompatible with BcUtil and disabled, when that addon is detected.
 
 ### Accurate Timer Durations
 
-![](https://github.com/KittenApps/WCE/blob/upstream-4.63-repo/static/bceTimerInput.png)
+![](https://github.com/KittenApps/fbc-fork/blob/upstream-4.63-repo/static/bceTimerInput.png)
 
 FBC allows you to set timer locks at a greater accuracy. Does not allow exceeding maximum duration of the locks.
 
@@ -110,20 +110,20 @@ FBC can automatically enter your password, when you lose connection to the game.
 
 ### Forced Labor: Club Slave
 
-![](https://github.com/KittenApps/WCE/blob/upstream-4.63-repo/static/bceForceCS.png)
+![](https://github.com/KittenApps/fbc-fork/blob/upstream-4.63-repo/static/bceForceCS.png)
 
 FBC allows owners to send their submissives to work as club slaves, when both are running the supported versions of FBC.
 
 ### Extended Wardrobe
 
-![](https://github.com/KittenApps/WCE/blob/upstream-4.63-repo/static/bceExtendedWardrobe.png)
+![](https://github.com/KittenApps/fbc-fork/blob/upstream-4.63-repo/static/bceExtendedWardrobe.png)
 
 FBC allows expanding your wardrobe to 96 slots. Note that this will make the wardrobe open a bit slower.
 
 ### Layer-priority editor and ability to loosen/tighten restraints
 
-![](https://github.com/KittenApps/WCE/blob/upstream-4.63-repo/static/bceLayering1.png)
-![](https://github.com/KittenApps/WCE/blob/upstream-4.63-repo/static/bceLayering2.png)
+![](https://github.com/KittenApps/fbc-fork/blob/upstream-4.63-repo/static/bceLayering1.png)
+![](https://github.com/KittenApps/fbc-fork/blob/upstream-4.63-repo/static/bceLayering2.png)
 
 FBC allows manual editing of an asset's priority — the value the game uses to decide what item shows over others. When you select an item, you should see either:
 
